@@ -1,0 +1,148 @@
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      /* Deep space background with a faint purple bloom at the top */
+      background: radial-gradient(ellipse at 50% 0%, #1e0f3a 0%, #090912 65%);
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Rounded',
+                   'Segoe UI', system-ui, Helvetica, sans-serif;
+    }
+
+
+   
+    .phone-shell {
+      width: 340px;
+      background: #1c1c26;
+      border-radius: 46px;
+      padding: 18px 18px 26px;
+
+     
+      box-shadow:
+        inset 0 0 0 1.5px #2d2d3e,
+        0 0 0 2.5px #252535,
+        0 0 90px rgba(120, 50, 230, 0.20),
+        0 50px 90px rgba(0, 0, 0, 0.75);
+    }
+
+   
+    .speaker-bar {
+      width: 54px;
+      height: 5px;
+      background: #2d2d3e;
+      border-radius: 3px;
+      margin: 0 auto 18px;
+    }
+
+
+  
+    .display {
+      padding: 0 14px 20px;
+      min-height: 125px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;   
+      align-items: flex-end;       
+      gap: 2px;
+    }
+
+   
+    .display-expression {
+      font-size: 1rem;
+      color: #5a5a72;
+      min-height: 22px;
+      letter-spacing: 0.04em;
+    }
+
+   
+    .display-number {
+      font-size: 5rem;
+      font-weight: 300;
+      color: #f0f0ff;
+      letter-spacing: -3px;
+      line-height: 1;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+
+      
+      transition: font-size 0.14s ease;
+    }
+
+
+   
+    .button-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+   
+    .btn {
+      height: 70px;
+      border: none;
+      border-radius: 50%;        
+      font-size: 1.5rem;
+      font-weight: 400;
+      cursor: pointer;
+      outline: none;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+
+      transition:
+        transform 0.1s ease,
+        filter 0.12s ease,
+        background-color 0.15s ease,
+        color 0.15s ease;
+    }
+
+    
+    .btn:active {
+      transform: scale(0.90);
+      filter: brightness(0.72);
+    }
+
+    
+    .btn-fn {
+      background: #38383e;
+      color: #f0f0ee;
+      font-size: 1.2rem;
+    }
+    .btn-fn:hover { background: #46464e; }
+
+    
+    .btn-num {
+      background: #27272f;
+      color: #f0f0ff;
+    }
+    .btn-num:hover { background: #35353e; }
+
+   
+    .btn-op {
+      background: #7632e8;
+      color: #ffffff;
+    }
+    .btn-op:hover { background: #8645f5; }
+
+   
+    .btn-op.selected {
+      background: #ede8ff;
+      color: #7632e8;
+      box-shadow: 0 0 18px rgba(118, 50, 232, 0.45);
+    }
+
+    
+    .btn-zero {
+      grid-column: span 2;
+      border-radius: 35px;
+      text-align: left;
+      padding-left: 28px;
+    }
